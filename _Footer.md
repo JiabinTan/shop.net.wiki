@@ -1,0 +1,1 @@
+All rights under applicable laws are hereby reserved by KOMO.
